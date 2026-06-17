@@ -50,7 +50,13 @@ class User
             return null;
         }
     }
-  
+
+  public function hapus ($id){
+    $sql= "DELETE FROM USER $this->table WHERE id=" . $id;
+    $result= $this->conn->query($sql);
+
+    return $result;
+    }
 
    
 }
