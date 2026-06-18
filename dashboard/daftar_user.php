@@ -38,11 +38,11 @@
                   <td><?php echo $user ['asal']; ?></td>
                   <td>
                     <a href="delete_user.php?id=<?php echo $user ['id']; ?>">delete</a> | edit
+                    <a href="index.php?halaman=edit_user.php&id=<?php echo $user['id']; ?>">edit</a> 
                 </td>
                 </tr>
               <?php
-              }
-              ?>
+            
               </tbody>
             </table>
           </div>
