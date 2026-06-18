@@ -6,15 +6,13 @@
         $conn = $db->koneksi();
         $user = new User($conn);
 
-        $result = $user->getAllUsers():
+        $result = $user->getAllUsers();
         $daftar_user = $result->fetch_all(MYSQLI_ASSOC);
         ?>
         <main class="col-md-9 ms-sm-auto col-lg-10 px-md-4">
           <h1 class="mt-4">Daftar User</h1>
           <hr />
-          a href="index.php?halaman=tambah_user_form.php
-          class= "btn btn-primary mmb-3".Tambah User /a
-
+          <a href= "index.php?halaman=tambah_user_form.php" class="btn btn-primary mb-3">Tambah User</a>
           <div class="table-responsive small">
             <table class="table table-striped table-sm">
               <thead>
@@ -37,12 +35,12 @@
                   <td><?php echo $user ['email']; ?></td>
                   <td><?php echo $user ['asal']; ?></td>
                   <td>
-                    <a href="delete_user.php?id=<?php echo $user ['id']; ?>">delete</a> | edit
-                    <a href="index.php?halaman=edit_user.php&id=<?php echo $user['id']; ?>">edit</a> 
-                </td>
+                    <a href= "delete_user.php?id=<?php echo $user ['id']; ?>">delete</a>|
+                    <a href= "index.php?halaman=edit_user_form.php&id=<?php echo $user['id']; ?>">edit</a>
                 </tr>
               <?php
-            
+              }
+              ?>
               </tbody>
             </table>
           </div>

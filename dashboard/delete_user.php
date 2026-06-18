@@ -1,11 +1,11 @@
- <?php
-        include '../user.php';
-        include '../database.php';
+<?php
+include '../user.php';
+include '../database.php';
 
-        $db = new Database();
-        $conn = $db->koneksi();
-        $user = new User($conn);
+$db = new Database();
+$conn = $db->koneksi();
+$user = new User($conn);
 
-        $id = $_GET['id'];
-        $user->hapus($id);
-        header("Location: daftar_user.php");
+$id = $_GET ['id'];
+$user->hapus($id);
+header("Location: index.php");

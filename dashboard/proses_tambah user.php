@@ -13,4 +13,4 @@ $koneksi_db = $database->koneksi();
 $user = new user ($koneksi_db);
 $user->create($username, $email, $asal, $password);
 
-header("Location: index.php");
+header ("Location: index.php");

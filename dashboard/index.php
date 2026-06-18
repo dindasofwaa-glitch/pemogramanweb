@@ -6,7 +6,9 @@ if(!isset($_SESSION['is_logged_in'])) {
   exit;
 }
 
-$halaman = $_GET['halaman'] ?? '<daftar_user.php';
+$halaman = $_GET['halaman'] ?? 'daftar_user.php';
+
+
 
 ?>
 <!doctype html>
