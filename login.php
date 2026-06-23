@@ -21,6 +21,10 @@ if($ditemukan == false){
     exit;
 }else{
     $_SESSION['is_logged_in'] = true;
+
+    $_SESSION['username'] = $username;
+    $_SESSION['login_count'] = 1;
+
     header ("Location: dashboard/index.php");
     exit;
 }

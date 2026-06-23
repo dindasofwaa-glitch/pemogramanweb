@@ -11,6 +11,12 @@
         ?>
         <main class="col-md-9 ms-sm-auto col-lg-10 px-md-4">
           <h1 class="mt-4">Daftar User</h1>
+
+          <div class="alert alert-success">
+         Selamat Datang <?php echo $_SESSION['username']; ?>,
+         Anda telah login sebanyak
+         <?php echo $_SESSION['login_count']; ?> kali
+         </div>
           <hr />
           <a href= "index.php?halaman=tambah_user_form.php" class="btn btn-primary mb-3">Tambah User</a>
           <div class="table-responsive small">
